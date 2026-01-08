@@ -1,0 +1,97 @@
+/* GLOBAL BACKGROUND */
+body {
+    background: linear-gradient(135deg, #f4f7fb, #e9eff8);
+    min-height: 100vh;
+  }
+  
+  /* MAIN CONTENT */
+  main {
+    animation: fadeSlide 0.4s ease;
+  }
+  
+  
+  /* CARD */
+  .card {
+    border-radius: 14px;
+    border: none;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  }
+
+  .card,
+.table-responsive {
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.06);
+}
+
+@keyframes fadeSlide {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .table-hover tbody tr {
+    transition: background-color 0.2s ease, transform 0.15s ease;
+  }
+  
+  .table-hover tbody tr:hover {
+    background-color: #f3f6ff;
+    transform: scale(1.005);
+  }
+
+  .btn {
+    transition: all 0.2s ease;
+  }
+  
+  .btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+  }
+  
+  
+  /* TABLE */
+  .table th {
+    background-color: #f8f9fa;
+    cursor: pointer;
+  }
+  
+  .table-hover tbody tr:hover {
+    background-color: #f1f5ff;
+    transition: 0.2s;
+  }
+  
+  /* BADGE */
+  .badge {
+    border-radius: 10px;
+    font-weight: 500;
+  }
+  
+  /* BUTTON */
+  .btn {
+    border-radius: 10px;
+  }
+  
+  /* MODAL */
+  .modal-content {
+    border-radius: 16px;
+  }
+  
+  /* INPUT */
+  .form-control,
+  .form-select {
+    border-radius: 10px;
+  }
+  
+  /* HEADER */
+  .page-title {
+    font-weight: 700;
+    letter-spacing: -0.3px;
+  }
+
+  
+  
